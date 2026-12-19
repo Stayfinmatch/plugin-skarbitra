@@ -1,0 +1,32 @@
+{
+  "name": "plugin-skarbitra",
+  "version": "1.0.0",
+  "description": "Non-custodial Polymarket CLOB V2 trader, 5m/15m sniper, 24/7 stop-loss & Solana/Pump.fun/EVM anti-rug swap plugin for elizaOS",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/",
+    "src/",
+    "images/",
+    "README.md"
+  ],
+  "keywords": [
+    "plugin",
+    "elizaos",
+    "polymarket",
+    "solana",
+    "pumpfun",
+    "defi",
+    "trading"
+  ],
+  "dependencies": {
+    "skarbitra-mcp": "^1.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stayfinmatch/plugin-skarbitra.git"
+  },
+  "author": "SK Data Labs (https://skdatalabs.com)",
+  "license": "MIT"
+}
