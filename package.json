@@ -1,7 +1,7 @@
 {
   "name": "plugin-skarbitra",
-  "version": "1.0.0",
-  "description": "Non-custodial Polymarket CLOB V2 trader, 5m/15m sniper, 24/7 stop-loss & Solana/Pump.fun/EVM anti-rug swap plugin for elizaOS",
+  "version": "1.0.1",
+  "description": "Non-custodial Polymarket CLOB V2 trader (Verified Builder SKArbitra), 5m/15m crypto momentum & Dutch-book sniper, 24/7 stop-loss guard, and Solana Token-2022 / EVM anti-rug swap plugin.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -9,16 +9,22 @@
     "dist/",
     "src/",
     "images/",
+    "elizaos.plugin.json",
+    "LICENSE",
     "README.md"
   ],
   "keywords": [
-    "plugin",
     "elizaos",
+    "eliza",
+    "plugin",
+    "elizaos-plugin",
+    "elizaos-plugins",
     "polymarket",
     "solana",
     "pumpfun",
     "defi",
-    "trading"
+    "trading",
+    "x402"
   ],
   "dependencies": {
     "skarbitra-mcp": "^1.1.0"
@@ -27,6 +33,7 @@
     "type": "git",
     "url": "git+https://github.com/Stayfinmatch/plugin-skarbitra.git"
   },
+  "homepage": "https://skdatalabs.com/arbitrage",
   "author": "SK Data Labs (https://skdatalabs.com)",
   "license": "MIT"
 }
