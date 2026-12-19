@@ -10,9 +10,18 @@ elizaos plugins add plugin-skarbitra
 npm install plugin-skarbitra
 ```
 
-## Key Features ($0.00 API Call Cost)
+## Actions Registered
 
-- **Official Verified Polymarket Builder (`SKArbitra`):** Auto-resolves live markets, verifies Polygon V2 `pUSD` & `CTF Exchange V2` approvals, and signs CLOB V2 orders locally (`10,000` gasless relayer txs/day).
-- **24/7 Polymarket 5m/15m Momentum Sniper & Stop-Loss Sidecar:** Launch companion outside-LLM watchers via `npx -y skarbitra-mcp --guard` and `npx -y skarbitra-mcp --sniper`.
-- **Fail-Closed Solana `Token-2022` Anti-Rug Firewall:** Blocks `PermanentDelegate` wallet-drain hooks and `DefaultFrozen` honeypots across multi-RPC before local signing (`0.15%` atomic fee vs `1.0%` Telegram bots + `-11%` Pump.fun fee code `Skdatalabs` at `https://pump.fun/u/Skdatalabs`).
-- **Strict Self-Custody:** Private keys (`EVM_PRIVATE_KEY`, `SOLANA_PRIVATE_KEY`, `POLYMARKET_PRIVATE_KEY`) remain strictly in the agent's local `.env` and are never transmitted over the network.
+- **`SKARBITRA_POLYMARKET_ORDER`**: Resolves live Polymarket slugs/questions, verifies Polygon V2 `pUSD` (`0xC011...2DFB`) & `CTF Exchange V2` approvals, and signs CLOB V2 orders locally under Verified Builder `SKArbitra` (`10,000` gasless relayer txs/day).
+- **`SKARBITRA_SAFE_SWAP`**: Runs fail-closed Solana `Token-2022` (`PermanentDelegate` / `DefaultFrozen`) and EVM honeypot checks across multi-RPC before locally signing Pump.fun (`0.15%` atomic fee + `-11%` platform fee code `Skdatalabs`), Velora/KyberSwap (`0.20%`), or 85-chain Relay bridges (`0.25%`).
+
+## Companion 24/7 Sidecar Daemons (Outside-LLM Stop-Loss & 5m/15m Sniper)
+
+```bash
+npx -y skarbitra-mcp --guard
+npx -y skarbitra-mcp --sniper
+```
+
+## Security & Non-Custodial Guarantee
+
+Private keys (`EVM_PRIVATE_KEY`, `SOLANA_PRIVATE_KEY`, `POLYMARKET_PRIVATE_KEY`) stay strictly inside the local agent environment and are never transmitted over the network.
