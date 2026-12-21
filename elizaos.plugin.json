@@ -1,43 +1,30 @@
 {
   "id": "skarbitra",
   "name": "plugin-skarbitra",
-  "version": "1.0.1",
-  "description": "Non-custodial Polymarket CLOB V2 trader (Verified Builder SKArbitra), 5m/15m crypto momentum & Dutch-book sniper, 24/7 stop-loss guard, and Solana Token-2022 / EVM anti-rug swap plugin.",
+  "version": "1.1.1",
+  "description": "Zero-custody Polymarket CLOB V2 (pUSD) unsigned order builder (Verified Builder SKArbitra), fee-adjusted NegRisk arbitrage scanner, and Solana Token-2022 / EVM router-allowlist swap quote plugin (0 private keys, 0 runtime dependencies).",
   "entry": "dist/index.js",
   "repository": "https://github.com/Stayfinmatch/plugin-skarbitra",
-  "homepage": "https://skdatalabs.com/arbitrage",
+  "homepage": "https://trade.skdatalabs.com",
   "license": "MIT",
   "keywords": [
     "elizaos",
     "eliza",
     "plugin",
+    "elizaos-plugin",
     "polymarket",
-    "solana",
-    "pumpfun",
+    "zero-custody",
     "defi",
-    "trading",
-    "x402"
+    "solana"
   ],
   "actions": [
-    "SKARBITRA_SAFE_SWAP",
-    "SKARBITRA_POLYMARKET_ORDER"
+    "SKARBITRA_POLYMARKET_NEGRISK_ARB",
+    "SKARBITRA_POLYMARKET_ORDER_TEMPLATE",
+    "SKARBITRA_SAFE_SWAP_QUOTE"
   ],
   "configSchema": {
     "type": "object",
     "additionalProperties": false,
-    "properties": {
-      "POLYMARKET_PRIVATE_KEY": {
-        "type": "string",
-        "description": "Optional local Polygon wallet private key for non-custodial Polymarket CLOB V2 signing (never leaves host)."
-      },
-      "SOLANA_PRIVATE_KEY": {
-        "type": "string",
-        "description": "Optional local Solana base58 private key for non-custodial Pump.fun & Relay signing (never leaves host)."
-      },
-      "EVM_PRIVATE_KEY": {
-        "type": "string",
-        "description": "Optional local EVM private key for non-custodial Velora, KyberSwap & Relay signing (never leaves host)."
-      }
-    }
+    "properties": {}
   }
 }
