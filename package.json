@@ -1,18 +1,29 @@
 {
   "name": "plugin-skarbitra",
-  "version": "1.0.1",
-  "description": "Non-custodial Polymarket CLOB V2 trader (Verified Builder SKArbitra), 5m/15m crypto momentum & Dutch-book sniper, 24/7 stop-loss guard, and Solana Token-2022 / EVM anti-rug swap plugin.",
+  "version": "1.1.1",
+  "description": "Zero-custody Polymarket CLOB V2 (pUSD) unsigned order builder (Verified Builder SKArbitra), fee-adjusted NegRisk arbitrage scanner, and Solana Token-2022 / EVM router-allowlist swap quote plugin (0 private keys, 0 runtime dependencies).",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./elizaos.plugin.json": "./elizaos.plugin.json"
+  },
   "files": [
     "dist/",
     "src/",
+    "test/",
     "images/",
     "elizaos.plugin.json",
     "LICENSE",
     "README.md"
   ],
+  "scripts": {
+    "test": "node --test test/plugin.test.mjs"
+  },
   "keywords": [
     "elizaos",
     "eliza",
@@ -20,20 +31,20 @@
     "elizaos-plugin",
     "elizaos-plugins",
     "polymarket",
+    "clob-v2",
+    "zero-custody",
     "solana",
-    "pumpfun",
-    "defi",
-    "trading",
-    "x402"
+    "defi"
   ],
-  "dependencies": {
-    "skarbitra-mcp": "^1.1.0"
-  },
+  "dependencies": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Stayfinmatch/plugin-skarbitra.git"
   },
-  "homepage": "https://skdatalabs.com/arbitrage",
-  "author": "SK Data Labs (https://skdatalabs.com)",
-  "license": "MIT"
+  "homepage": "https://trade.skdatalabs.com",
+  "author": "SK Data Labs <stefankach@gmail.com> (https://skdatalabs.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
 }
