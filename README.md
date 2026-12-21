@@ -13,11 +13,16 @@ Non-custodial **ElizaOS** market-intelligence and unsigned payload builder plugi
 
 ## Install & Run Verification Suite
 
+Install from npm (`0` external dependencies):
+
 ```bash
 npm install plugin-skarbitra@1.1.1
-# Or clone & run the zero-dependency Node test suite:
-git clone https://github.com/Stayfinmatch/plugin-skarbitra.git
-cd plugin-skarbitra && npm test
+```
+
+Or run the `3/3` zero-dependency Node TAP security test suite in an isolated `/tmp` subshell:
+
+```bash
+(rm -rf /tmp/plugin-skarbitra-verify && git clone -q https://github.com/Stayfinmatch/plugin-skarbitra.git /tmp/plugin-skarbitra-verify && cd /tmp/plugin-skarbitra-verify && npm test && rm -rf /tmp/plugin-skarbitra-verify)
 ```
 
 ## License
