@@ -1,27 +1,14 @@
 {
-  "id": "skarbitra",
+  "id": "plugin-skarbitra",
   "name": "plugin-skarbitra",
-  "version": "1.1.1",
-  "description": "Zero-custody Polymarket CLOB V2 (pUSD) unsigned order builder (Verified Builder SKArbitra), fee-adjusted NegRisk arbitrage scanner, and Solana Token-2022 / EVM router-allowlist swap quote plugin (0 private keys, 0 runtime dependencies).",
-  "entry": "dist/index.js",
-  "repository": "https://github.com/Stayfinmatch/plugin-skarbitra",
-  "homepage": "https://trade.skdatalabs.com",
+  "version": "1.1.2",
+  "description": "Zero-custody Polymarket CLOB V2 (pUSD) unsigned order builder (SKArbitra Builder: 25 bps taker / 5 bps maker, $0.00 API fee), fee-adjusted NegRisk arbitrage scanner, and Solana Token-2022 / EVM router-allowlist swap & Relay bridge plugin (0 private keys, 0 runtime dependencies).",
   "license": "MIT",
-  "keywords": [
-    "elizaos",
-    "eliza",
-    "plugin",
-    "elizaos-plugin",
-    "polymarket",
-    "zero-custody",
-    "defi",
-    "solana"
-  ],
-  "actions": [
-    "SKARBITRA_POLYMARKET_NEGRISK_ARB",
-    "SKARBITRA_POLYMARKET_ORDER_TEMPLATE",
-    "SKARBITRA_SAFE_SWAP_QUOTE"
-  ],
+  "repository": "https://github.com/Stayfinmatch/plugin-skarbitra",
+  "images": {
+    "logo": "images/logo.jpg",
+    "banner": "images/banner.jpg"
+  },
   "configSchema": {
     "type": "object",
     "additionalProperties": false,

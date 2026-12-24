@@ -1,7 +1,7 @@
 {
   "name": "plugin-skarbitra",
-  "version": "1.1.1",
-  "description": "Zero-custody Polymarket CLOB V2 (pUSD) unsigned order builder (Verified Builder SKArbitra), fee-adjusted NegRisk arbitrage scanner, and Solana Token-2022 / EVM router-allowlist swap quote plugin (0 private keys, 0 runtime dependencies).",
+  "version": "1.1.2",
+  "description": "Zero-custody Polymarket CLOB V2 (pUSD) unsigned order builder (SKArbitra Builder: 25 bps taker / 5 bps maker, $0.00 API fee), fee-adjusted NegRisk arbitrage scanner, and Solana Token-2022 / EVM router-allowlist swap & Relay bridge plugin (0 private keys, 0 runtime dependencies).",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -9,42 +9,36 @@
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
-    },
-    "./elizaos.plugin.json": "./elizaos.plugin.json"
+    }
   },
   "files": [
-    "dist/",
-    "src/",
-    "test/",
-    "images/",
+    "dist",
+    "src",
+    "test",
+    "images",
     "elizaos.plugin.json",
-    "LICENSE",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "test": "node --test test/plugin.test.mjs"
   },
-  "keywords": [
-    "elizaos",
-    "eliza",
-    "plugin",
-    "elizaos-plugin",
-    "elizaos-plugins",
-    "polymarket",
-    "clob-v2",
-    "zero-custody",
-    "solana",
-    "defi"
-  ],
-  "dependencies": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Stayfinmatch/plugin-skarbitra.git"
   },
   "homepage": "https://trade.skdatalabs.com",
-  "author": "SK Data Labs <stefankach@gmail.com> (https://skdatalabs.com)",
+  "keywords": [
+    "elizaos",
+    "plugin",
+    "polymarket",
+    "clob-v2",
+    "pusd",
+    "solana",
+    "relay",
+    "zero-custody"
+  ],
+  "author": "SK Data Labs <stefan@skdatalabs.com>",
   "license": "MIT",
-  "engines": {
-    "node": ">=18.0.0"
-  }
+  "dependencies": {}
 }
