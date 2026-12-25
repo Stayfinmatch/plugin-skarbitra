@@ -2,7 +2,7 @@
   "id": "plugin-skarbitra",
   "name": "plugin-skarbitra",
   "version": "1.1.2",
-  "description": "Zero-custody Polymarket CLOB V2 (pUSD) unsigned order builder (SKArbitra Builder: 25 bps taker / 5 bps maker, $0.00 API fee), fee-adjusted NegRisk arbitrage scanner, and Solana Token-2022 / EVM router-allowlist swap & Relay bridge plugin (0 private keys, 0 runtime dependencies).",
+  "description": "Zero-custody Polymarket CLOB V2 (pUSD), Solana Jupiter/Pump.fun Token-2022 anti-rug, and 7-chain EVM DEX/Relay intelligence & unsigned transaction builder ($0.00 API fee, zero private keys in plugin; external signing via https://trade.skdatalabs.com/sign or separate skarbitra-trader CLI).",
   "license": "MIT",
   "repository": "https://github.com/Stayfinmatch/plugin-skarbitra",
   "images": {
